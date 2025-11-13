@@ -1,0 +1,16 @@
+{
+  "profiles": [
+    {
+      "name": "utkarsh",
+      "email": "56utkarshpatel@gmail.com",
+      "image": "https://res.cloudinary.com/dars3d9ni/image/upload/v1763027852/cqinpcjs2nchzkgh9byg.jpg",
+      "id": "2b99"
+    },
+    {
+      "id": "557e",
+      "name": "margi",
+      "email": "margi@gmail.com",
+      "image": "https://res.cloudinary.com/dars3d9ni/image/upload/v1763034689/nv6e8kqwnrbk4l6utpbr.png"
+    }
+  ]
+}
